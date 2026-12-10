@@ -1,0 +1,77 @@
+/* Smart Campus Parking - Custom accents over AtlantaFX 3.0.0 */
+
+.app-title {
+    -fx-font-size: 20px;
+    -fx-font-weight: bold;
+}
+
+.app-subtitle {
+    -fx-font-size: 12px;
+    -fx-opacity: 0.72;
+}
+
+.field-label {
+    -fx-font-weight: bold;
+}
+
+.badge-connected {
+    -fx-background-color: #DCFCE7;
+    -fx-text-fill: #166534;
+    -fx-font-weight: bold;
+    -fx-padding: 4 12 4 12;
+    -fx-background-radius: 14;
+}
+
+.badge-disconnected {
+    -fx-background-color: #FEE2E2;
+    -fx-text-fill: #991B1B;
+    -fx-font-weight: bold;
+    -fx-padding: 4 12 4 12;
+    -fx-background-radius: 14;
+}
+
+.metric-available {
+    -fx-background-color: #ECFDF5;
+    -fx-text-fill: #047857;
+    -fx-font-weight: bold;
+    -fx-padding: 5 12 5 12;
+    -fx-background-radius: 8;
+    -fx-border-color: #A7F3D0;
+    -fx-border-radius: 8;
+}
+
+.metric-reserved {
+    -fx-background-color: #FEF3C7;
+    -fx-text-fill: #92400E;
+    -fx-font-weight: bold;
+    -fx-padding: 5 12 5 12;
+    -fx-background-radius: 8;
+    -fx-border-color: #FDE68A;
+    -fx-border-radius: 8;
+}
+
+.status-available {
+    -fx-text-fill: #15803D;
+    -fx-font-weight: bold;
+}
+
+.status-reserved {
+    -fx-text-fill: #B45309;
+    -fx-font-weight: bold;
+}
+
+.status-info {
+    -fx-font-size: 13px;
+}
+
+.status-conflict {
+    -fx-text-fill: #B45309;
+    -fx-font-weight: bold;
+    -fx-font-size: 13px;
+}
+
+.status-error {
+    -fx-text-fill: #DC2626;
+    -fx-font-weight: bold;
+    -fx-font-size: 13px;
+}

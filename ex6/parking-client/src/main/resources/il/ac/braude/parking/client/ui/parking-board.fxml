@@ -1,0 +1,104 @@
+<?xml version="1.0" encoding="UTF-8"?>
+
+<?import javafx.geometry.Insets?>
+<?import javafx.scene.control.Button?>
+<?import javafx.scene.control.ComboBox?>
+<?import javafx.scene.control.Label?>
+<?import javafx.scene.control.ProgressIndicator?>
+<?import javafx.scene.control.Separator?>
+<?import javafx.scene.control.TableColumn?>
+<?import javafx.scene.control.TableView?>
+<?import javafx.scene.control.TextField?>
+<?import javafx.scene.control.ToggleButton?>
+<?import javafx.scene.layout.BorderPane?>
+<?import javafx.scene.layout.HBox?>
+<?import javafx.scene.layout.Region?>
+<?import javafx.scene.layout.VBox?>
+
+<BorderPane prefHeight="620.0" prefWidth="920.0" styleClass="app-root"
+            xmlns="http://javafx.com/javafx/21"
+            xmlns:fx="http://javafx.com/fxml/1"
+            fx:controller="il.ac.braude.parking.client.ui.ParkingBoardController">
+
+    <!-- TOP HEADER & TOOLBAR -->
+    <top>
+        <VBox spacing="12.0" styleClass="header-container">
+            <padding>
+                <Insets bottom="14.0" left="20.0" right="20.0" top="16.0" />
+            </padding>
+
+            <!-- Row 1: Title, Connection Badge, Theme Toggle -->
+            <HBox alignment="CENTER_LEFT" spacing="12.0">
+                <VBox spacing="2.0">
+                    <Label styleClass="app-title" text="Smart Campus Parking" />
+                    <Label styleClass="app-subtitle" text="Live Multi-Client Dashboard (Layer 4 JavaFX over braude-ocsf-plus)" />
+                </VBox>
+                <Region HBox.hgrow="ALWAYS" />
+                <Label fx:id="connectionBadgeLabel" styleClass="badge-disconnected" text="Disconnected" />
+                <ToggleButton fx:id="themeToggleButton" onAction="#onToggleThemeClicked" styleClass="flat" text="Dark Theme" />
+            </HBox>
+
+            <Separator />
+
+            <!-- Row 2: Student ID, Zone Selector, Subscribe Button, Live Summary Metrics -->
+            <HBox alignment="CENTER_LEFT" spacing="12.0">
+                <Label styleClass="field-label" text="Student ID:" />
+                <TextField fx:id="studentIdField" prefWidth="120.0" promptText="e.g. S-1001" text="S-1001" />
+
+                <Label styleClass="field-label" text="Parking Zone:" />
+                <ComboBox fx:id="zoneComboBox" prefWidth="140.0" />
+
+                <Button fx:id="subscribeButton" onAction="#onSubscribeClicked" styleClass="accent" text="Subscribe Zone" />
+
+                <Region HBox.hgrow="ALWAYS" />
+
+                <HBox alignment="CENTER" spacing="10.0">
+                    <Label fx:id="availableCountLabel" styleClass="metric-available" text="Available: 0" />
+                    <Label fx:id="reservedCountLabel" styleClass="metric-reserved" text="Reserved: 0" />
+                </HBox>
+            </HBox>
+        </VBox>
+    </top>
+
+    <!-- CENTER: LIVE PARKING SPOTS TABLE -->
+    <center>
+        <VBox spacing="10.0">
+            <padding>
+                <Insets bottom="12.0" left="20.0" right="20.0" top="12.0" />
+            </padding>
+            <TableView fx:id="spotsTable" VBox.vgrow="ALWAYS">
+                <columns>
+                    <TableColumn fx:id="spotIdCol" prefWidth="120.0" text="Spot ID" />
+                    <TableColumn fx:id="zoneCol" prefWidth="130.0" text="Zone" />
+                    <TableColumn fx:id="statusCol" prefWidth="150.0" text="Status" />
+                    <TableColumn fx:id="reservedByCol" prefWidth="210.0" text="Reserved By" />
+                    <TableColumn fx:id="versionCol" prefWidth="110.0" text="Version" />
+                </columns>
+                <columnResizePolicy>
+                    <TableView fx:constant="CONSTRAINED_RESIZE_POLICY" />
+                </columnResizePolicy>
+                <placeholder>
+                    <Label text="Select a zone and click Subscribe Zone to load live parking spots." />
+                </placeholder>
+            </TableView>
+        </VBox>
+    </center>
+
+    <!-- BOTTOM: ACTION BAR & LIVE STATUS BANNER -->
+    <bottom>
+        <VBox spacing="10.0" styleClass="footer-container">
+            <padding>
+                <Insets bottom="16.0" left="20.0" right="20.0" top="10.0" />
+            </padding>
+            <Separator />
+            <HBox alignment="CENTER_LEFT" spacing="12.0">
+                <Button fx:id="reserveButton" onAction="#onReserveClicked" prefWidth="150.0" styleClass="success" text="Reserve Spot" />
+                <Button fx:id="releaseButton" onAction="#onReleaseClicked" prefWidth="150.0" styleClass="danger" text="Release Spot" />
+                <ProgressIndicator fx:id="loadingIndicator" maxHeight="22.0" maxWidth="22.0" visible="false" />
+                <Region HBox.hgrow="ALWAYS" />
+                <Label fx:id="statusLabel" maxWidth="520.0" styleClass="status-info" text="Ready." wrapText="true" />
+            </HBox>
+        </VBox>
+    </bottom>
+
+</BorderPane>

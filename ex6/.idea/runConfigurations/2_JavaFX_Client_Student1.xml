@@ -1,0 +1,10 @@
+<component name="ProjectRunConfigurationManager">
+  <configuration default="false" name="2. JavaFX Client - Student 1 (S-1001)" type="Application" factoryName="Application">
+    <option name="MAIN_CLASS_NAME" value="il.ac.braude.parking.client.ParkingGuiLauncher" />
+    <option name="PROGRAM_PARAMETERS" value="localhost 5555 S-1001" />
+    <module name="parking-client" />
+    <method v="2">
+      <option name="Make" enabled="true" />
+    </method>
+  </configuration>
+</component>

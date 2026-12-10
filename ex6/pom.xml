@@ -1,0 +1,24 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<project xmlns="http://maven.apache.org/POM/4.0.0"
+         xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance"
+         xsi:schemaLocation="http://maven.apache.org/POM/4.0.0 https://maven.apache.org/xsd/maven-4.0.0.xsd">
+    <modelVersion>4.0.0</modelVersion>
+
+    <groupId>il.ac.braude</groupId>
+    <artifactId>smart-campus-ex6-parent</artifactId>
+    <version>1.0-SNAPSHOT</version>
+    <packaging>pom</packaging>
+
+    <name>Smart Campus Parking - Exercise 6 (JavaFX + Async OCSF+)</name>
+
+    <modules>
+        <!-- Layer 1 & 2: Standalone reusable communication framework (UNTOUCHED from Ex5!) -->
+        <module>braude-ocsf-plus</module>
+        <!-- Layer 3: Shared domain DTOs & MessageType (UNTOUCHED from Ex5!) -->
+        <module>parking-common</module>
+        <!-- Layer 3: Server + MySQL Repository (SOLVED from Ex5 - zero edits needed in Ex6!) -->
+        <module>parking-server</module>
+        <!-- Layer 3 & 4: Client Gateway + JavaFX 25 Modern GUI (AtlantaFX + Scene Builder 25) -->
+        <module>parking-client</module>
+    </modules>
+</project>

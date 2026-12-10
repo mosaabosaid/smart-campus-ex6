@@ -1,0 +1,9 @@
+<component name="ProjectRunConfigurationManager">
+  <configuration default="false" name="1. SmartCampusServer (Port 5555)" type="Application" factoryName="Application">
+    <option name="MAIN_CLASS_NAME" value="il.ac.braude.parking.server.SmartCampusServer" />
+    <module name="parking-server" />
+    <method v="2">
+      <option name="Make" enabled="true" />
+    </method>
+  </configuration>
+</component>
